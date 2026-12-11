@@ -141,8 +141,21 @@ def build_candidate(stage, day, start, run=run_script):
     if dce.get('coverage', {}).get('errors'):
         raise ValueError('Some DCE products failed; refusing a partial publication: ' +
                          json.dumps(dce['coverage']['errors'], ensure_ascii=False))
-    for name in ['merge_exchanges.py', 'source_rank_fallback.py']:
-        run(stage, name)
+    run(stage, 'merge_exchanges.py')
+    # The old official endpoints may omit historical reports that were already
+    # published from another source. Preserve only the same real contract and
+    # retain its original provenance; never fill a missing target-day quote.
+    from source_eastmoney import preserve_history
+    old_markets = {m['code']: m for m in json.loads(previous_research.read_text(encoding='utf-8'))['markets']}
+    candidate_path = stage / 'dist/data.json'
+    packet = json.loads(candidate_path.read_text(encoding='utf-8'))
+    for market in packet['markets']:
+        market['history'] = preserve_history(market['history'], old_markets.get(market['code'], {}),
+                                             market['main']['contract'], start, day)
+        if any(b.get('provider') == 'previous-validated-source' for b in market['history']):
+            market['historyNote'] = '缺失历史保留同合约已验证原来源，见逐条记录。'
+    candidate_path.write_text(json.dumps(packet, ensure_ascii=False, allow_nan=False), encoding='utf-8')
+    run(stage, 'source_rank_fallback.py')
     run(stage,'source_continuous.py','--previous',str(previous_research))
     for name in ['analyze_markets.py','check_analysis.py','check_continuous.py']:
         run(stage,name)

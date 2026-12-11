@@ -167,7 +167,11 @@ def build(asof, start, workers=4):
     rank_doc = fetch(asof, 'holding')
     ranks = parse_ranks(rank_doc) if 'text' in rank_doc else {}
     markets = []
+    prior_path = ROOT / 'dist/previous-research.json'
+    scope = {m['code'].upper() for m in json.loads(prior_path.read_text(encoding='utf-8'))['markets'] if m['exchange'] == 'CZCE'} if prior_path.exists() else None
     for code in sorted({r['code'].upper() for r in parsed[latest['date']]}):
+        if scope is not None and code not in scope:
+            continue
         contracts = sorted((r for r in parsed[latest['date']] if r['code'] == code.lower()),
                            key=lambda r: r['oi'] or 0, reverse=True)
         active = [r for r in contracts if r['close'] and (r['volume'] or 0) > 0]

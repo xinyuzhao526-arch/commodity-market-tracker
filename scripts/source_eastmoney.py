@@ -16,9 +16,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 LIST = 'https://push2.eastmoney.com/api/qt/clist/get'
 LIST_ENDPOINTS = (LIST, 'https://82.push2.eastmoney.com/api/qt/clist/get',
-                  'https://push2delay.eastmoney.com/api/qt/clist/get',
-                  'https://40.push2.eastmoney.com/api/qt/clist/get',
-                  'https://push2his.eastmoney.com/api/qt/clist/get')
+                  'https://push2delay.eastmoney.com/api/qt/clist/get')
 KLINE = 'https://push2his.eastmoney.com/api/qt/stock/kline/get'
 PAGE = 'https://quote.eastmoney.com/center/gridlist.html#futures_qh'
 VENUES = {113: {'SHFE'}, 114: {'DCE'}, 115: {'CZCE'}, 142: {'INE'}, 225: {'GFEX'}}
