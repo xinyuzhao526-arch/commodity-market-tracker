@@ -1,6 +1,9 @@
 name: Daily commodity research
-
 on:
+  schedule:
+    # Asia/Shanghai: weekday 18:17/20:17; Tue-Sat 09:23 catch-up.
+    - cron: '17 10,12 * * 1-5'
+    - cron: '23 1 * * 2-6'
   workflow_dispatch:
     inputs:
       as_of:
@@ -14,17 +17,14 @@ on:
   push:
     branches: [main]
     paths: ['dist/**', 'scripts/**', 'requirements.txt', '.github/workflows/daily-update.yml']
-
 permissions:
   contents: read
-
 concurrency:
   group: commodity-research-production
   cancel-in-progress: false
-
 jobs:
   update:
-    # Live side-by-side probes: this pool currently reaches Eastmoney reliably.
+    # Exchange reports and Sina fixed-contract daily bars.
     runs-on: windows-latest
     timeout-minutes: 90
     defaults:
@@ -35,6 +35,7 @@ jobs:
     env:
       PYTHONUNBUFFERED: '1'
       PYTHONUTF8: '1'
+      NO_PROXY: '.shfe.com.cn,.czce.com.cn,.dce.com.cn,.gfex.com.cn,.sina.com.cn'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -73,7 +74,7 @@ jobs:
           args=()
           if [ -n "$TARGET_DATE" ]; then args+=(--as-of "$TARGET_DATE"); fi
           if [ "$REBUILD" = "true" ]; then args+=(--rebuild); fi
-          python scripts/refresh_daily.py --provider eastmoney "${args[@]}"
+          python scripts/refresh_daily.py --provider exchanges "${args[@]}"
       - name: Recheck missing rankings when close is already published
         id: rank_fallback
         if: github.event_name != 'push' && steps.refresh.outputs.changed != 'true'
@@ -82,7 +83,7 @@ jobs:
         id: fundamentals
         if: github.event_name != 'push'
         run: |
-          python scripts/source_live_fundamentals.py --provider eastmoney
+          python scripts/source_live_fundamentals.py --provider exchanges
           python scripts/install_terminal_ui.py
           python scripts/check_live_fundamentals.py
       - name: Save validated source cache
@@ -116,7 +117,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-
   pages:
     if: vars.ENABLE_GITHUB_PAGES == 'true'
     needs: update
