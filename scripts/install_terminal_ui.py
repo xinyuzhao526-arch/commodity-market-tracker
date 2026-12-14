@@ -21,6 +21,10 @@ history_path=ROOT/'dist/historical-research.json'
 history=json.loads(history_path.read_text(encoding='utf-8')) if history_path.exists() else {'products':{},'events':[]}
 history_payload=json.dumps(history,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c').replace('&','\\u0026')
 domestic+='\nconst HISTORICAL_RESEARCH='+history_payload+';\n'+(ROOT/'scripts/historical_research_ui.js').read_text(encoding='utf-8')
+series=json.loads((ROOT/'dist/public-series.json').read_text(encoding='utf-8'))
+names=[dict(code=m['code'],name=m['name']) for m in json.loads((ROOT/'dist/data.json').read_text(encoding='utf-8'))['markets']]
+center_data=json.dumps([series,names],ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<',r'\u003c')
+domestic+='\nconst [PUBLIC3,PUBLIC_NAMES]='+center_data+';\n'+(ROOT/'scripts/center.js').read_text(encoding='utf-8')
 ui=ui.replace('// END TERMINAL UI',domestic+'\n// END TERMINAL UI')
 if '// BEGIN TERMINAL UI' in s:
  a=s.index('// BEGIN TERMINAL UI');b=s.index('// END TERMINAL UI',a)+len('// END TERMINAL UI');s=s[:a]+ui+s[b:]
@@ -30,7 +34,7 @@ s=re.sub(r'// END TERMINAL UI\s*(?=function render\()', '// END TERMINAL UI\n', 
 label='''<span class="chart-unit">${m.aggregateScope==='representative-contract'?(m.mainMatchedContinuous?'已匹配主力合约':'盘后代表合约'):'持仓量最大合约'}</span>'''
 while label+label in s:s=s.replace(label+label,label)
 p.write_text(s,encoding='utf-8')
-css='\n'.join((ROOT/'scripts'/name).read_text(encoding='utf-8') for name in ['terminal.css','terminal_readability.css','terminal_visual.css'])
+css='\n'.join((ROOT/'scripts'/name).read_text(encoding='utf-8') for name in ['terminal.css','terminal_readability.css','terminal_visual.css','center.css'])
 (ROOT/'dist/style.css').write_text(css,encoding='utf-8')
 print('Terminal interface installed.')
 

@@ -79,6 +79,10 @@ jobs:
         id: rank_fallback
         if: github.event_name != 'push' && steps.refresh.outputs.changed != 'true'
         run: python scripts/source_rank_fallback.py --refresh --only-if-filled
+      - name: Update macro, COT and continuous series
+        id: public_series
+        if: github.event_name != 'push'
+        run: python scripts/public_series.py
       - name: Refresh physical inventory and domestic supply series
         id: fundamentals
         if: github.event_name != 'push'
@@ -95,13 +99,13 @@ jobs:
       - name: Build offline HTML
         run: python scripts/export_html.py --output dist/market-tracker.html
       - name: Commit the complete snapshot
-        if: steps.refresh.outputs.changed == 'true' || steps.rank_fallback.outputs.changed == 'true' || steps.fundamentals.outputs.changed == 'true'
+        if: steps.public_series.outputs.changed == 'true' || steps.refresh.outputs.changed == 'true' || steps.rank_fallback.outputs.changed == 'true' || steps.fundamentals.outputs.changed == 'true'
         env:
           SNAPSHOT_DATE: ${{ steps.refresh.outputs.as_of }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist/data.json dist/fundamentals.json dist/app.js dist/style.css dist/index.html
+          git add dist/public-series.json dist/data.json dist/fundamentals.json dist/app.js dist/style.css dist/index.html
           git diff --cached --quiet && exit 0
           git commit -m "data: refresh commodity and physical fundamentals $SNAPSHOT_DATE"
           git push origin HEAD:${{ github.event.repository.default_branch }}
