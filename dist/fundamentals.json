@@ -1,7 +1,7 @@
 {
   "schema": "fundamentals-v1",
-  "asOf": "2026-12-15",
-  "checkedAt": "2026-12-16T14:47:38+08:00",
+  "asOf": "2026-12-16",
+  "checkedAt": "2026-12-17T04:01:29+08:00",
   "inventories": [
     {
       "id": "SHFE官方:cu:receipt:仓库",
@@ -10,7 +10,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -236,6 +236,13 @@
           "change": 10063.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 30056.0,
+          "change": -3202.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -246,7 +253,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -472,6 +479,13 @@
           "change": 1450.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 29097.0,
+          "change": -100.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -482,7 +496,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -708,6 +722,13 @@
           "change": -1096.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 30991.0,
+          "change": -2170.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -718,7 +739,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -944,6 +965,13 @@
           "change": -250.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5456.0,
+          "change": -126.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -954,7 +982,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -1180,6 +1208,13 @@
           "change": -181.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 81796.0,
+          "change": -516.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -1190,7 +1225,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -1416,6 +1451,13 @@
           "change": -181.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1501.0,
+          "change": -28.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -1426,7 +1468,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -1652,6 +1694,13 @@
           "change": 303.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 192333.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -1662,7 +1711,7 @@
       "unit": "吨",
       "scope": "厂库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -1888,6 +1937,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -1898,7 +1954,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -2124,6 +2180,13 @@
           "change": 3.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5405.0,
+          "change": -30.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -2134,7 +2197,7 @@
       "unit": "千克",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -2360,6 +2423,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 119889.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -2370,7 +2440,7 @@
       "unit": "千克",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -2596,6 +2666,13 @@
           "change": 5322.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1264704.0,
+          "change": 12864.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -2606,7 +2683,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -2832,6 +2909,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10058.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -2842,7 +2926,7 @@
       "unit": "吨",
       "scope": "厂库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -3068,6 +3152,13 @@
           "change": -6600.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 32400.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -3078,7 +3169,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -3304,6 +3395,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -3314,7 +3412,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -3540,6 +3638,13 @@
           "change": -2652.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 167255.0,
+          "change": -1768.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -3550,7 +3655,7 @@
       "unit": "吨",
       "scope": "厂库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -3776,6 +3881,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -3786,7 +3898,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -4012,6 +4124,13 @@
           "change": -731.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 47472.0,
+          "change": -61.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -4022,7 +4141,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261130/ZH/all.html",
       "frequency": "daily",
       "history": [
         {
@@ -4248,6 +4367,13 @@
           "change": 574.0,
           "previous": null,
           "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261215/ZH/all.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4311.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/dailystock_20261216/ZH/all.html"
         }
       ]
     },
@@ -4258,7 +4384,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -4484,6 +4610,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -4494,7 +4627,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -4720,6 +4853,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -4730,7 +4870,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -4956,6 +5096,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -4966,7 +5113,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -5192,6 +5339,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 900.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -5202,7 +5356,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -5428,6 +5582,13 @@
           "change": -28.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10052.0,
+          "change": 634.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -5438,7 +5599,7 @@
       "unit": "张",
       "scope": "交易所合计",
       "provider": "CZCE官方",
-      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261127/FutureDataWhsheet.xlsx",
+      "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261130/FutureDataWhsheet.xlsx",
       "frequency": "daily",
       "history": [
         {
@@ -5664,6 +5825,13 @@
           "change": -145.0,
           "previous": null,
           "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261215/FutureDataWhsheet.xlsx"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 18643.0,
+          "change": -161.0,
+          "previous": null,
+          "sourceUrl": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261216/FutureDataWhsheet.xlsx"
         }
       ]
     },
@@ -5674,7 +5842,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5728,7 +5896,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5782,7 +5950,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5836,7 +6004,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5890,7 +6058,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5944,7 +6112,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -5998,7 +6166,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -6052,7 +6220,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -6106,7 +6274,7 @@
       "unit": "千克",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -6160,7 +6328,7 @@
       "unit": "吨",
       "scope": "仓库",
       "provider": "SHFE官方",
-      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261127/ZH/all.html",
+      "sourceUrl": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261204/ZH/all.html",
       "frequency": "weekly",
       "history": [
         {
@@ -6517,6 +6685,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4850.0,
+          "change": -250.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -6831,6 +7006,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1146.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -6980,6 +7162,13 @@
         },
         {
           "date": "2026-12-15",
+          "value": 396.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
           "value": 396.0,
           "change": 0.0,
           "previous": null,
@@ -7298,6 +7487,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 47715.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -7612,6 +7808,13 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 21910.0,
+          "change": -3000.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -7852,6 +8055,13 @@
         },
         {
           "date": "2026-12-15",
+          "value": 1901.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
           "value": 1901.0,
           "change": 0.0,
           "previous": null,
@@ -8170,6 +8380,13 @@
           "change": -566.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 75566.0,
+          "change": -150.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -8447,6 +8664,13 @@
           "date": "2026-12-15",
           "value": 3700.0,
           "change": -300.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3600.0,
+          "change": -100.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -14344,9 +14568,93 @@
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         },
         {
+          "date": "2026-11-30",
+          "value": 2547.0,
+          "change": -14887.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 2831.0,
+          "change": 284.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2831.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2843.0,
+          "change": 12.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3175.0,
+          "change": 332.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3175.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3744.0,
+          "change": 569.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3744.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3864.0,
+          "change": 120.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
           "date": "2026-12-11",
           "value": 3917.0,
           "change": 53.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3977.0,
+          "change": 60.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3977.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3977.0,
+          "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -14574,9 +14882,93 @@
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         },
         {
+          "date": "2026-11-30",
+          "value": 4923.0,
+          "change": -7101.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5293.0,
+          "change": 370.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6573.0,
+          "change": 1280.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 6981.0,
+          "change": 408.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9183.0,
+          "change": 2202.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 11518.0,
+          "change": 2335.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 12208.0,
+          "change": 690.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 12858.0,
+          "change": 650.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 13098.0,
+          "change": 240.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
           "date": "2026-12-11",
           "value": 13328.0,
           "change": 230.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 12846.0,
+          "change": -482.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 11896.0,
+          "change": -950.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10407.0,
+          "change": -1489.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -14804,8 +15196,92 @@
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         },
         {
+          "date": "2026-11-30",
+          "value": 5980.0,
+          "change": -8100.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 9160.0,
+          "change": 3180.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9650.0,
+          "change": 490.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 9790.0,
+          "change": 140.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9960.0,
+          "change": 170.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10050.0,
+          "change": 90.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10390.0,
+          "change": 340.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 10900.0,
+          "change": 510.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 10940.0,
+          "change": 40.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
           "date": "2026-12-11",
           "value": 10940.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 10940.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 11280.0,
+          "change": 340.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 11280.0,
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
@@ -15034,9 +15510,93 @@
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         },
         {
+          "date": "2026-11-30",
+          "value": 2426.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 2426.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2595.0,
+          "change": 169.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2556.0,
+          "change": -39.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2476.0,
+          "change": -80.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2358.0,
+          "change": -118.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2264.0,
+          "change": -94.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2272.0,
+          "change": 8.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2264.0,
+          "change": -8.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
           "date": "2026-12-11",
           "value": 2256.0,
           "change": -8.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2256.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2395.0,
+          "change": 139.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2381.0,
+          "change": -14.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -15264,9 +15824,93 @@
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         },
         {
+          "date": "2026-11-30",
+          "value": 4759.0,
+          "change": -15.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4759.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4905.0,
+          "change": 146.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4851.0,
+          "change": -54.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4641.0,
+          "change": -210.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4687.0,
+          "change": 46.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4675.0,
+          "change": -12.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4682.0,
+          "change": 7.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4683.0,
+          "change": 1.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
           "date": "2026-12-11",
           "value": 4672.0,
           "change": -11.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4601.0,
+          "change": -71.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4594.0,
+          "change": -7.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4561.0,
+          "change": -33.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -17773,7 +18417,7 @@
     {
       "source": "shfe-daily",
       "status": "ok",
-      "latest": "2026-12-15",
+      "latest": "2026-12-16",
       "errors": []
     },
     {
@@ -17785,14 +18429,23 @@
     {
       "source": "czce",
       "status": "ok",
-      "latest": "2026-12-15",
+      "latest": "2026-12-16",
       "errors": []
     },
     {
       "source": "gfex",
-      "status": "ok",
-      "latest": "2026-12-15",
-      "errors": []
+      "status": "partial",
+      "latest": "2026-12-14",
+      "errors": [
+        {
+          "date": "2026-12-16",
+          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-15",
+          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        }
+      ]
     },
     {
       "source": "dce-official",
@@ -17840,9 +18493,36 @@
       "error": null
     },
     {
+      "source": "em-si",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-lc",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-ps",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-pt",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-pd",
+      "status": "ok",
+      "error": null
+    },
+    {
       "source": "nbs-production",
-      "status": "failed",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='data.stats.gov.cn', port=443): Read timed out. (read timeout=18)"
+      "status": "partial",
+      "errors": [
+        "锂离子电池: ValueError: no valid NBS monthly observations"
+      ]
     },
     {
       "source": "casde",
