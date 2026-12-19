@@ -1,7 +1,7 @@
 {
   "schema": "fundamentals-v1",
   "asOf": "2026-12-18",
-  "checkedAt": "2026-12-19T00:24:33+08:00",
+  "checkedAt": "2026-12-19T14:33:20+08:00",
   "inventories": [
     {
       "id": "SHFE官方:cu:receipt:仓库",
@@ -9428,6 +9428,27 @@
           "change": -950.0,
           "previous": 12846.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10407.0,
+          "change": -1489.0,
+          "previous": 11896.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 9992.0,
+          "change": -415.0,
+          "previous": 10407.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 9902.0,
+          "change": -90.0,
+          "previous": 9992.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -9665,6 +9686,27 @@
           "value": 4594.0,
           "change": -7.0,
           "previous": 4601.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4561.0,
+          "change": -33.0,
+          "previous": 4594.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4559.0,
+          "change": -2.0,
+          "previous": 4561.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4517.0,
+          "change": -42.0,
+          "previous": 4559.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
@@ -9904,6 +9946,27 @@
           "change": 340.0,
           "previous": 10940.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 11280.0,
+          "change": 0.0,
+          "previous": 11280.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 11280.0,
+          "change": 0.0,
+          "previous": 11280.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 11280.0,
+          "change": 0.0,
+          "previous": 11280.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -10142,6 +10205,27 @@
           "change": 139.0,
           "previous": 2256.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2381.0,
+          "change": -14.0,
+          "previous": 2395.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 2331.0,
+          "change": -50.0,
+          "previous": 2381.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2331.0,
+          "change": 0.0,
+          "previous": 2331.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -10379,6 +10463,27 @@
           "value": 3977.0,
           "change": 0.0,
           "previous": 3977.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3977.0,
+          "change": 0.0,
+          "previous": 3977.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3973.0,
+          "change": -4.0,
+          "previous": 3977.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3973.0,
+          "change": 0.0,
+          "previous": 3973.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
@@ -19182,26 +19287,9 @@
     },
     {
       "source": "gfex",
-      "status": "partial",
-      "latest": "2026-12-14",
-      "errors": [
-        {
-          "date": "2026-12-18",
-          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
-        },
-        {
-          "date": "2026-12-17",
-          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
-        },
-        {
-          "date": "2026-12-16",
-          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
-        },
-        {
-          "date": "2026-12-15",
-          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
-        }
-      ]
+      "status": "ok",
+      "latest": "2026-12-18",
+      "errors": []
     },
     {
       "source": "dce-official",
@@ -19245,31 +19333,6 @@
     },
     {
       "source": "em-b",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-si",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-lc",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-ps",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-pt",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-pd",
       "status": "ok",
       "error": null
     },
