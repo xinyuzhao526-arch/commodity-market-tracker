@@ -1,7 +1,7 @@
 {
   "schema": "fundamentals-v1",
   "asOf": "2026-12-29",
-  "checkedAt": "2026-12-29T16:33:01+08:00",
+  "checkedAt": "2026-12-30T02:08:35+08:00",
   "inventories": [
     {
       "id": "SHFE官方:cu:receipt:仓库",
@@ -17107,6 +17107,41 @@
           "change": 0.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4045.0,
+          "change": 72.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4045.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 4045.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4045.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4645.0,
+          "change": 600.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -17447,6 +17482,41 @@
           "date": "2026-12-22",
           "value": 8231.0,
           "change": -210.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 8199.0,
+          "change": -32.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 7979.0,
+          "change": -220.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 7759.0,
+          "change": -220.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7655.0,
+          "change": -104.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 7825.0,
+          "change": 170.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -17791,6 +17861,41 @@
           "change": 50.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 11330.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 11450.0,
+          "change": 120.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 11450.0,
+          "change": 0.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 11670.0,
+          "change": 220.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 11770.0,
+          "change": 100.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -18133,6 +18238,41 @@
           "change": -2.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2443.0,
+          "change": -17.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2445.0,
+          "change": 2.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2443.0,
+          "change": -2.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2533.0,
+          "change": 90.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 2507.0,
+          "change": -26.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
       ],
       "note": "原字段ON_WARRANT_NUM（仓单数量），不作为社会库存；与官方系列不拼接。"
@@ -18473,6 +18613,41 @@
           "date": "2026-12-22",
           "value": 4497.0,
           "change": -5.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4490.0,
+          "change": -7.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4447.0,
+          "change": -43.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 4443.0,
+          "change": -4.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4431.0,
+          "change": -12.0,
+          "previous": null,
+          "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4425.0,
+          "change": -6.0,
           "previous": null,
           "sourceUrl": "https://data.eastmoney.com/ifdata/kcsj.html"
         }
@@ -21156,9 +21331,14 @@
     },
     {
       "source": "gfex",
-      "status": "ok",
-      "latest": "2026-12-29",
-      "errors": []
+      "status": "partial",
+      "latest": "2026-12-28",
+      "errors": [
+        {
+          "date": "2026-12-29",
+          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        }
+      ]
     },
     {
       "source": "dce-official",
@@ -21202,6 +21382,31 @@
     },
     {
       "source": "em-b",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-si",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-lc",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-ps",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-pt",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "source": "em-pd",
       "status": "ok",
       "error": null
     },
