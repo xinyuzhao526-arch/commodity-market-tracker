@@ -1,7 +1,7 @@
 {
   "schema": "fundamentals-v1",
   "asOf": "2026-12-31",
-  "checkedAt": "2027-01-01T01:59:48+08:00",
+  "checkedAt": "2027-01-01T16:36:02+08:00",
   "inventories": [
     {
       "id": "SHFE官方:cu:receipt:仓库",
@@ -11486,6 +11486,13 @@
           "change": 85.0,
           "previous": 7825.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 7995.0,
+          "change": 85.0,
+          "previous": 7910.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -11801,6 +11808,13 @@
           "change": 0.0,
           "previous": 4425.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 4511.0,
+          "change": 86.0,
+          "previous": 4425.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -12112,6 +12126,13 @@
         },
         {
           "date": "2026-12-30",
+          "value": 11770.0,
+          "change": 0.0,
+          "previous": 11770.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-31",
           "value": 11770.0,
           "change": 0.0,
           "previous": 11770.0,
@@ -12431,6 +12452,13 @@
           "change": 130.0,
           "previous": 2507.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 2637.0,
+          "change": 0.0,
+          "previous": 2637.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
       "dateValidation": "接口gen_date回显，逐仓数量和增减校验",
@@ -12745,6 +12773,13 @@
           "value": 5055.0,
           "change": 410.0,
           "previous": 4645.0,
+          "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 5383.0,
+          "change": 328.0,
+          "previous": 5055.0,
           "sourceUrl": "http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
         }
       ],
@@ -21863,14 +21898,9 @@
     },
     {
       "source": "gfex",
-      "status": "partial",
-      "latest": "2026-12-30",
-      "errors": [
-        {
-          "date": "2026-12-31",
-          "error": "HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList"
-        }
-      ]
+      "status": "ok",
+      "latest": "2026-12-31",
+      "errors": []
     },
     {
       "source": "dce-official",
@@ -21914,31 +21944,6 @@
     },
     {
       "source": "em-b",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-si",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-lc",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-ps",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-pt",
-      "status": "ok",
-      "error": null
-    },
-    {
-      "source": "em-pd",
       "status": "ok",
       "error": null
     },
